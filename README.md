@@ -1,80 +1,44 @@
-# java-foundations
-# GitHub launch kit — ready for 1 Jan 2027
+# ai-engineering-roadmap
 
-Checked 26 Dec 2026: GitHub is connected as **vashist-krish**, with **0 public repos**. So January Week 1 starts from a clean slate — these three READMEs are drafted so Day 1 is coding, not writing boilerplate.
+My AI Engineering roadmap, followed from 1 January 2027.
+Python is my one main language. DSA is in Python too.
+College: AIML electives. Long-term direction: GATE → MTech → funded PhD.
 
-## 1. Profile README (repo: `vashist-krish/vashist-krish`)
+Every phase ends with something built, evaluated where it matters,
+and pushed here with a README. Watch/read → code it myself → explain it.
 
-```markdown
-# Hi, I'm Krish 👋
+## Roadmap (36-40 weeks)
+- [ ] Phase 0 (Weeks 1-2): Python + Git — data-cleaning script with Pandas
+- [ ] Phase 1 (Weeks 2-6): Math for ML — linear algebra, calculus, probability/statistics; gradient descent in NumPy from scratch
+- [ ] Phase 2 (Weeks 5-12): Classical ML (scikit-learn) — 2 Kaggle-style projects with proper splits and metrics
+- [ ] Phase 3 (Weeks 10-18): Deep learning + PyTorch — image classifier, micrograd-style backprop by hand
+- [ ] Phase 4 (Weeks 16-22): Transformers and LLMs — tiny GPT from scratch, attention explained in my own words
+- [ ] Phase 5 (Weeks 20-28): LLM applications — RAG chatbot, tool-using agent, MCP
+- [ ] Phase 6 (Weeks 24-30): Evaluation, observability, guardrails — eval set + before/after scores
+- [ ] Phase 7 (Weeks 28-34): Backend, Docker, MLOps, deployment — FastAPI + Docker + CI/CD
+- [ ] Phase 8 (Weeks 34-38): Fine-tuning and advanced topics (LoRA/QLoRA, quantization)
+- [ ] Phase 9 (Weeks 30-40): Capstones — RAG document Q&A, tool-using agent, eval dashboard, research reproduction
 
-Building toward a full-time off-campus Java developer role in 2027.
-
-**Currently (Jan–Jul 2027):** following a Java Full Stack + Spring AI + AppSec roadmap
-- Core Java, Spring Boot, REST APIs, Spring Security/JWT
-- AppSec / OWASP break-and-fix, JUnit + Mockito + Testcontainers
-- Kafka, Spring AI (RAG, pgvector, tool calling), AWS + CI/CD
-- DSA in Java in parallel (300–400 problems target)
-
-**Repos**
-- `java-foundations` — Core Java, SQL/PostgreSQL + JDBC, mini-projects
-- `dsa-java` — DSA solutions in Java, organised by topic
-
-> Rule I code by: watch/read → code it myself → explain it in 3–5 lines.
-> If I can't explain it, I don't own it yet.
-```
-
-## 2. `java-foundations` README
-
-```markdown
-# java-foundations
-
-Core Java foundations, built week by week from 1 Jan 2027 as Month 1 of a
-Java Full Stack + Spring AI + AppSec roadmap.
-
-## Roadmap
-- [ ] Week 1 (1–7 Jan): Git/GitHub + Java basics
-- [ ] Week 2 (8–14 Jan): OOP, interfaces, exception handling
-- [ ] Week 3 (15–21 Jan): Collections, generics, streams + console mini-project
-- [ ] Week 4 (22–28 Jan): SQL/PostgreSQL + JDBC CRUD project
-- [ ] 29–31 Jan: Bridge into Spring Boot
+## January 2027
+- Week 1 (1-7 Jan): Python + Git foundations, first DSA arrays in Python
+- Week 2 (8-14 Jan): NumPy/Pandas, vectors and matrices
+- Week 3 (15-21 Jan): Linear algebra + calculus intuition, regression in NumPy
+- Week 4 (22-28 Jan): Probability/statistics, gradient descent draft
+- 29-31 Jan: Gradient descent from scratch finished, README, review
 
 ## Projects
-| Project | What it does | Concepts |
-|---|---|---|
-| _console mini-project_ | _coming Week 3_ | Collections, streams, validation |
-| _JDBC CRUD app_ | _coming Week 4_ | PostgreSQL, PreparedStatement, schema design |
+| Project | What it does | Concepts | Status |
+|---|---|---|---|
+| Gradient descent in NumPy | Linear regression from scratch | Calculus, optimisation | January |
+| Classical ML projects | Classification + regression | scikit-learn, metrics | Phase 2 |
+| Tiny GPT | Transformer from scratch | Attention, tokenization | Phase 4 |
+| RAG document Q&A | Chat over PDFs with citations | Embeddings, vector search, evals | Phase 5-6 |
+| Tool-using agent | Agent with 3+ tools / MCP | Tool calling, traces | Phase 5-6 |
 
-## How to run
-Each project folder has its own README with run steps.
-```
+## Rules
+- One main language: Python.
+- No phase is "done" until something is built and pushed.
+- Explain every concept in 3-5 lines in my own words.
+- Busy-day minimum: 45 minutes coding + 1 DSA problem, pushed.
 
-## 3. `dsa-java` README
 
-```markdown
-# dsa-java
-
-DSA in Java, Jan–Apr 2027. Target: 300–400 problems.
-Every solution includes approach + time/space complexity in comments.
-
-## Progress
-- Month 1 (Jan): arrays, searching, sorting, strings, recursion — target 55–70
-- Mistakes log: `mistakes.md` — every problem I got wrong, why, and the pattern I missed
-
-## Structure
-```
-arrays/  searching/  sorting/  strings/  recursion/  ...
-```
-```
-
-## Suggested Day-1 order (1 Jan, ~30 min of setup, then code)
-1. Create the three repos above (public) and paste in these READMEs.
-2. Confirm on your MacBook Air: `java -version` (JDK 21), `git --version`, IntelliJ opens.
-3. First commits: one Java basics file in `java-foundations`, first array problem in `dsa-java`.
-4. Then Week 1 runs as planned — Git fluency + Java basics, 12–15 DSA problems.
-
-## One thing still unverified
-GitHub OAuth is connected, but whether the Muse GitHub App is installed on
-specific repositories hasn't been confirmed. If you want me to create/push
-these repos for you, you'll need to select them when prompted; otherwise
-creating them yourself on github.com takes two minutes each.
